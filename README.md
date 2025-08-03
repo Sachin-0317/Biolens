@@ -1,3 +1,3 @@
-# biolens_demo_3
+# project_biolens
 
 A new Flutter project.
